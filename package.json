@@ -1,0 +1,12 @@
+{
+  "name": "nivel-2027",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Experiencia interactiva arquitectónica para Año Nuevo 2027",
+  "scripts": {
+    "start": "vite --host 0.0.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
