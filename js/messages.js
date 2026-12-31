@@ -1,11 +1,11 @@
 export const discoveries = [
   {
     location: "EL ACCESO",
-    body: "Que este año llegue con ideas nuevas, oportunidades inesperadas y pueda comenzar proyectos que lo emocionen."
+    body: "Que este año siga teniendo todo el amor y el apoyo de su familia y amigos, aunque esten lejos."
   },
   {
     location: "EL PABELLÓN",
-    body: "Que todo el esfuerzo en lo que hace encuentre su recompensa, que pueda ver sus ideas tomar forma y sentirse orgulloso de cada paso."
+    body: "Que todo el esfuerzo en lo que hace tenga recompensas, que pueda ver sus ideas tomar forma y sentirse orgulloso de cada una."
   },
   {
     location: "EL MIRADOR",
